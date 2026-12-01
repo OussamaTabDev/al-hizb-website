@@ -17,6 +17,18 @@
   document.querySelectorAll("[data-lang-toggle]").forEach((b) =>
     b.addEventListener("click", () => applyLang(root.dataset.lang === "ar" ? "en" : "ar")));
 
+  // Resolve the app version from the source repository's latest published release.
+  fetch("https://api.github.com/repos/OussamaTabDev/al-hizb-website/releases/latest", {
+    headers: { Accept: "application/vnd.github+json" },
+  }).then((response) => {
+    if (!response.ok) throw new Error(`GitHub release lookup failed (${response.status})`);
+    return response.json();
+  }).then((release) => {
+    const version = String(release.tag_name || "").replace(/^v/, "");
+    if (!version) return;
+    document.querySelectorAll("[data-app-version]").forEach((el) => { el.textContent = version; });
+  }).catch((error) => console.warn("Using fallback app version:", error));
+
   const toggle = document.querySelector("[data-nav-toggle]");
   const nav = document.querySelector("[data-nav]");
   if (toggle && nav) {

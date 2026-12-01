@@ -29,7 +29,9 @@ The site uses relative asset and page links, so it works both at the GitHub Page
 
 ## Android download releases
 
-The website's download buttons use the `app-release.apk` asset from the latest GitHub Release in this repository. To publish an update, create a release with a `v*` tag (for example `v1.2.0`) and attach the signed APK using the exact asset name `app-release.apk`. The current public download is Al Hizb v1.1.0.
+The APK is mirrored from the private [`OussamaTabDev/azan-simple-page`](https://github.com/OussamaTabDev/azan-simple-page) release into this public website repository. The site's download buttons use this repository's latest `app-release.apk`, and the visible version is read from this repository's GitHub Releases API.
+
+To enable automatic mirroring, create a fine-grained personal access token with access to **only** `OussamaTabDev/al-hizb-website` and **Contents: Read and write**, then add it as the `WEBSITE_RELEASE_TOKEN` Actions secret under **Settings → Secrets and variables → Actions** in the private `azan-simple-page` repository. Each new `v*` app release will then upload its APK to the matching public website release. Without the secret, the Android release still succeeds and the workflow logs a warning.
 
 ## Contents
 
