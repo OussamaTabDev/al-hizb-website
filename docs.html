@@ -3,166 +3,73 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>دليل الاستخدام — الحزب</title>
-  <meta name="description" content="Learn how to install Al Hizb and explore prayer times, the Quran, adhkar and Qibla.">
-  <meta name="theme-color" content="#172825">
-  <meta property="og:title" content="دليل الاستخدام — الحزب">
+  <title>دليل الاستخدام — الحزب | Al Hizb guide</title>
+  <meta name="description" content="How to install Al Hizb and what it can do. طريقة تثبيت الحزب وما يقدمه.">
+  <meta name="theme-color" content="#F6F0E2">
+  <link rel="icon" type="image/png" href="assets/app-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap">
-  <link rel="icon" type="image/png" href="assets/app-logo.png">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi&display=swap">
+  <link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
 <a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
-
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html" aria-label="Al Hizb home">
-      <img src="assets/app-logo.png" alt="" width="34" height="34">
-      <span class="brand-name">الحزب</span>
-    </a>
-    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span><span></span></button>
+    <a class="brand" href="index.html" aria-label="Al Hizb"><img src="assets/app-logo.png" alt="" width="38" height="38"><b>الحزب</b></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav class="nav" id="main-nav" data-nav aria-label="Main">
-      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
-      <a href="docs.html" aria-current="page"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
+      <a href="index.html#features"><span class="ar">المميزات</span><span class="en">Features</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
+      <a href="docs.html"><span class="ar">الدليل</span><span class="en">Guide</span></a>
+      <a href="index.html#download"><span class="ar">التحميل</span><span class="en">Download</span></a>
       <button class="lang-btn" type="button" data-lang-toggle>English</button>
+      <a class="btn btn-primary btn-sm header-dl" href="index.html#download"><span class="ar">حمّل التطبيق</span><span class="en">Get the app</span></a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="page-wrap">
+  <div class="page-head"><div class="wrap"><h1><span class="ar">دليل الاستخدام</span><span class="en">App guide</span></h1><p><span class="ar">كيف تثبّت التطبيق، وماذا يقدّم.</span><span class="en">How to install the app, and what it offers.</span></p></div></div>
+  <div class="page"><div class="wrap page-grid">
+    <nav class="toc" aria-label="On this page"><a href="#install"><span class="ar">التثبيت</span><span class="en">Install</span></a><a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a><a href="#data"><span class="ar">بياناتك</span><span class="en">Your data</span></a></nav>
+    <div class="doc">
+<section id="install"><h2><span class="ar">التثبيت على أندرويد</span><span class="en">Install on Android</span></h2>
+<p><span class="ar">حمّل الملف من الزر أدناه وافتحه من هاتفك. إذا طلب أندرويد السماح بالتثبيت من مصادر غير معروفة، فوافق للمتصفح أو مدير الملفات ثم أعد المحاولة.</span><span class="en">Download the file with the button below and open it on your phone. If Android asks you to allow installs from unknown sources, allow it for your browser or file manager and try again.</span></p>
+<ul><li><span class="ar">يتطلب أندرويد 7.0 أو أحدث.</span><span class="en">Requires Android 7.0 or newer.</span></li></ul>
+<div class="note"><span class="ar">كل إصدار يُنشر كإصدار منفصل على GitHub. قارن رقم الإصدار قبل التحديث.</span><span class="en">Each version is published as a separate GitHub release. Check the version number before updating.</span></div>
+<a class="btn btn-primary" href="https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk"><span class="ar">حمّل الإصدار 1.1.0</span><span class="en">Download version 1.1.0</span></a>
+<p style="margin-top:14px"><a href="https://github.com/OussamaTabDev/al-hizb-website/releases"><span class="ar">كل الإصدارات</span><span class="en">All releases</span></a></p></section>
 
-  <header class="page-head">
-    <div class="wrap page-head-inner">
-      <p class="kicker"><span class="ar">الحزب · دليل التطبيق</span><span class="en">Al Hizb · app guide</span></p>
-      <h1><span class="ar">دليل الاستخدام</span><span class="en">App guide</span></h1>
-      <p class="section-intro">
-        <span class="ar">طريقة التثبيت، وما الذي يقدمه التطبيق، وكيف تُحسب المواقيت وتُحفظ بياناتك.</span>
-        <span class="en">How to install the app, what it can do, how prayer times are calculated, and how your data is handled.</span>
-      </p>
-    </div>
-  </header>
+<section id="features"><h2><span class="ar">المميزات</span><span class="en">Features</span></h2>
+<h3><span class="ar">مواقيت الصلاة</span><span class="en">Prayer times</span></h3>
+<p><span class="ar">تُحسب المواقيت على جهازك. اختر مدينة أو حدّد موقعك بـ GPS، ثم اختر طريقة الحساب (6 طرق) والمذهب (يؤثر على وقت العصر) وقاعدة خطوط العرض العالية. ويعرض التطبيق التقويم الهجري.</span><span class="en">Times are calculated on your device. Choose a city or use GPS, then set the calculation method (6 methods), madhab (which affects Asr) and high-latitude rule. The app also shows the Hijri calendar.</span></p>
+<h3><span class="ar">الإشعارات والأذان</span><span class="en">Notifications and adhan</span></h3>
+<p><span class="ar">تنبيه عند كل صلاة بأذان مكة المكرمة المدمج، أو بملف صوتي ترفعه من الإعدادات.</span><span class="en">Each prayer can notify you with the built-in Makkah adhan or an audio file you upload in Settings.</span></p>
+<h3><span class="ar">القرآن الكريم</span><span class="en">The Quran</span></h3>
+<p><span class="ar">مصحف من 604 صفحات تقرؤه صفحة بصفحة، مع فهرس بالسور والأجزاء والأحزاب، والبحث، والإشارات المرجعية، والتفسير، والترجمة، وإعراب الآيات. ويمكن تنزيل اختلاف القراءات (ورش) لاستخدامه دون اتصال.</span><span class="en">A 604-page Mushaf you read page by page, with an index by surah, juz and hizb, search, bookmarks, tafsir, translation and i‘rab. Warsh readings can be downloaded for offline use.</span></p>
+<h3><span class="ar">الأذكار والأدعية</span><span class="en">Adhkar and duas</span></h3>
+<p><span class="ar">أذكار الصباح والمساء والنوم وبعد الصلاة، مع عدّاد لكل ذكر، ومجموعات مخصصة يمكنك إعادة ترتيبها.</span><span class="en">Morning, evening, sleep and post-prayer adhkar, a counter for each, and custom groups you can reorder.</span></p>
+<h3><span class="ar">القبلة والمساجد</span><span class="en">Qibla and mosques</span></h3>
+<p><span class="ar">بوصلة تشير إلى القبلة من موقعك، وخريطة بأقرب المساجد.</span><span class="en">A compass that points to the Qibla from your location, and a map of nearby mosques.</span></p>
+<h3><span class="ar">الحديث والتسبيح</span><span class="en">Hadith and tasbeeh</span></h3>
+<p><span class="ar">حديث يومي من مجموعة مختارة، وعدّاد تسبيح بسيط.</span><span class="en">A daily hadith from a curated collection, and a simple tasbeeh counter.</span></p></section>
 
-  <nav class="toc" aria-label="On this page">
-    <ol>
-      <li><a href="#install"><span class="ar">التثبيت على أندرويد</span><span class="en">Install on Android</span></a></li>
-      <li><a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a></li>
-      <li><a href="#data"><span class="ar">مصادر البيانات والخصوصية</span><span class="en">Data sources and privacy</span></a></li>
-      <li><a href="#setup"><span class="ar">إعدادات الموقع</span><span class="en">Website setup</span></a></li>
-    </ol>
-  </nav>
-
-  <article class="doc" id="install">
-    <h2><span class="ar">التثبيت على أندرويد</span><span class="en">Install on Android</span></h2>
-    <p>
-      <span class="ar">حمّل ملف <code>app-release.apk</code> من صفحة الإصدارات، ثم افتحه من هاتفك. إذا طلب منك الهاتف السماح بالتثبيت من مصادر غير معروفة، فوافق للمتصفح أو مدير الملفات ثم أعد المحاولة.</span>
-      <span class="en">Download <code>app-release.apk</code> from the releases page and open it on your phone. If Android asks you to allow installs from unknown sources, allow it for your browser or file manager and try again.</span>
-    </p>
-    <ul>
-      <li><span class="ar">المتطلب الأدنى: أندرويد 7.0 (واجهة 24).</span><span class="en">Minimum: Android 7.0 (API 24).</span></li>
-      <li><span class="ar">ملف <code>.aab</code> مخصص لمتجر Google Play، ولا يُثبت مباشرة.</span><span class="en">The <code>.aab</code> file is for Google Play and cannot be installed directly.</span></li>
-    </ul>
-    <div class="note">
-      <span class="ar">كل إصدار يُنشر كإصدار منفصل على GitHub. قارن رقم الإصدار قبل التحديث.</span>
-      <span class="en">Each version is published as a separate GitHub release. Check the version number before updating.</span>
-    </div>
-  </article>
-
-  <article class="doc" id="features">
-    <h2><span class="ar">المميزات</span><span class="en">Features</span></h2>
-    <h3><span class="ar">مواقيت الصلاة</span><span class="en">Prayer times</span></h3>
-    <p>
-      <span class="ar">تُحسب المواقيت محلياً عبر مكتبة adhan.js. يمكنك اختيار مدينة أو تحديد موقعك بـ GPS، واختيار طريقة الحساب (6 طرق) والمذهب (يؤثر على وقت العصر) وقاعدة خطوط العرض العالية. ويعرض التطبيق التقويم الهجري.</span>
-      <span class="en">Times are calculated on the device with adhan.js. Choose a city or use GPS, then set the calculation method (6 methods), madhab (which affects Asr) and high-latitude rule. The app also shows the Hijri calendar.</span>
-    </p>
-    <h3><span class="ar">الإشعارات والأذان</span><span class="en">Notifications and adhan</span></h3>
-    <p>
-      <span class="ar">تنبيه عند كل صلاة بالأذان المدمج (أذان مكة المكرمة) أو بملف صوتي ترفعه من الإعدادات.</span>
-      <span class="en">Each prayer can notify you with the built-in Makkah adhan or an audio file you upload in Settings.</span>
-    </p>
-    <h3><span class="ar">القرآن الكريم</span><span class="en">The Quran</span></h3>
-    <p>
-      <span class="ar">قارئ المصحف صفحة بصفحة (604 صفحة)، وفهرس بالسور والأجزاء والأحزاب، والبحث، والإشارات المرجعية، والتفسير، والترجمة، وإعراب الآيات. ويمكن تنزيل بيانات اختلاف القراءات (ورش) لاستخدامها دون اتصال.</span>
-      <span class="en">A page-by-page Mushaf reader (604 pages), an index by surah, juz and hizb, search, bookmarks, tafsir, translation and i'rab. Warsh readings-variant data can be downloaded for offline use.</span>
-    </p>
-    <h3><span class="ar">الأذكار والأدعية</span><span class="en">Adhkar and duas</span></h3>
-    <p>
-      <span class="ar">أذكار الصباح والمساء والنوم وبعد الصلاة، مع عداد لكل ذكر، ومجموعات مخصصة يمكن إعادة ترتيبها.</span>
-      <span class="en">Morning, evening, sleep and post-prayer adhkar, a counter for each, and custom groups you can reorder.</span>
-    </p>
-    <h3><span class="ar">القبلة والمساجد</span><span class="en">Qibla and mosques</span></h3>
-    <p>
-      <span class="ar">بوصلة تشير إلى القبلة من موقعك، وخريطة (Leaflet مع OpenStreetMap) تعرض أقرب المساجد.</span>
-      <span class="en">A compass that points to the Qibla from your location, and a map (Leaflet with OpenStreetMap) of nearby mosques.</span>
-    </p>
-    <h3><span class="ar">الحديث والتسبيح</span><span class="en">Hadith and tasbeeh</span></h3>
-    <p>
-      <span class="ar">حديث يومي من مجموعة مختارة، وعداد تسبيح بسيط.</span>
-      <span class="en">A daily hadith from a curated collection, and a simple tasbeeh counter.</span>
-    </p>
-  </article>
-
-  <article class="doc" id="data">
-    <h2><span class="ar">مصادر البيانات والخصوصية</span><span class="en">Data sources and privacy</span></h2>
-    <p>
-      <span class="ar">المشروع لا يملك خادماً خاصاً به ولا حسابات. الإعدادات والإشارات المرجعية والمجموعات تُحفظ على جهازك. تفاصيل الطلبات الشبكية والأذونات في <a href="privacy.html">سياسة الخصوصية</a>.</span>
-      <span class="en">The project has no backend of its own and no accounts. Settings, bookmarks and adhkar groups stay on your device. Network requests and permissions are detailed in the <a href="privacy.html">privacy policy</a>.</span>
-    </p>
-  </article>
-
-  <div class="dev doc">
-    <article id="setup">
-      <h2>Website setup</h2>
-      <p>This is a static website. It has no package manager, build step, backend, or installation requirements. Install Python 3, then run this command from the repository directory:</p>
-      <pre><code>python3 -m http.server 8000</code></pre>
-      <p>Open <code>http://localhost:8000</code> in your browser. You can also open <code>index.html</code> directly, though using a local server is more representative of deployment.</p>
-    </article>
-
-    <article id="website-structure">
-      <h2>Project structure</h2>
-      <ul>
-        <li><code>index.html</code> – landing page and app download links.</li>
-        <li><code>docs.html</code> – app and website documentation.</li>
-        <li><code>privacy.html</code> – privacy policy.</li>
-        <li><code>assets/</code> – site styles and script, font, logo, and screenshots.</li>
-        <li><code>.github/workflows/pages.yml</code> – automatic GitHub Pages deployment.</li>
-      </ul>
-      <p>The language switch is handled in <code>assets/site.js</code>. The website uses relative links and can be hosted at a project URL or a custom domain.</p>
-    </article>
-
-    <article id="website-deploy">
-      <h2>Publishing the website</h2>
-      <ol>
-        <li>In the GitHub repository, open <strong>Settings → Pages</strong>.</li>
-        <li>Set the source to <strong>GitHub Actions</strong>.</li>
-        <li>Push a change to <code>main</code>, or run <strong>Deploy GitHub Pages</strong> from the Actions tab.</li>
-      </ol>
-      <p>The workflow deploys the repository's static files directly—no build command is needed. The website's Android download button points to <code>app-release.apk</code> in the latest GitHub Release for this repository.</p>
-    </article>
-  </div>
-
+<section id="data"><h2><span class="ar">بياناتك</span><span class="en">Your data</span></h2>
+<p><span class="ar">لا حسابات ولا خادم خاص بالتطبيق. الإعدادات والإشارات المرجعية ومجموعات الأذكار تُحفظ على هاتفك. التفاصيل الكاملة في <a href="privacy.html">سياسة الخصوصية</a>.</span><span class="en">There are no accounts and no server of our own. Settings, bookmarks and adhkar groups stay on your phone. Full details are in the <a href="privacy.html">privacy policy</a>.</span></p></section>
 </div>
+  </div></div>
 </main>
-
 <footer class="site-footer">
   <div class="wrap foot">
-    <div class="foot-brand">
-      <img src="assets/app-logo.png" alt="" width="38" height="38">
-      <span><strong>الحزب</strong><span class="foot-tagline"><span class="ar">لصلاتك وذكرك وقراءتك</span><span class="en">For prayer, remembrance and reading</span></span></span>
-    </div>
+    <a class="brand" href="index.html"><img src="assets/app-logo.png" alt="" width="38" height="38"><b>الحزب</b></a>
     <nav aria-label="Footer">
-      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="docs.html"><span class="ar">الدليل</span><span class="en">Guide</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
     </nav>
-    <span class="copyright">© <span data-year>2026</span></span>
+    <span class="copy">© <span data-year>2026</span></span>
   </div>
 </footer>
-
-<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
 </body>
 </html>
