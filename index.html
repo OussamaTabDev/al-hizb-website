@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Al Hizb</title>
-  <meta name="description" content="Al Hizb: prayer times, adhkar, the Quran with tafsir and translation, and Qibla direction. Open source, no accounts, no ads. تطبيق مواقيت الصلاة والأذكار والقرآن واتجاه القبلة.">
-  <meta name="theme-color" content="#1f2c2c">
+  <title>Al Hizb — الحزب</title>
+  <meta name="description" content="Prayer times, Quran, adhkar and Qibla in one quiet app. No account, no ads. مواقيت الصلاة والقرآن والأذكار والقبلة في تطبيق واحد، بلا حسابات ولا إعلانات.">
+  <meta name="theme-color" content="#172825">
+  <meta property="og:title" content="Al Hizb — الحزب">
+  <meta property="og:description" content="Prayer times, Quran, adhkar and Qibla in one quiet app. No account, no ads.">
+  <meta property="og:image" content="assets/screen-home.jpg">
   <link rel="icon" type="image/png" href="assets/app-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,12 +24,12 @@
       <img src="assets/app-logo.png" alt="" width="34" height="34">
       <span class="brand-name">الحزب</span>
     </a>
-    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
-    <nav class="nav" data-nav aria-label="Main">
-      <a href="#features"><span class="ar">الميزات</span><span class="en">Features</span></a>
-      <a href="#inside"><span class="ar">من الداخل</span><span class="en">Inside</span></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="main-nav" data-nav aria-label="Main">
+      <a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a>
+      <a href="#inside"><span class="ar">لقطات</span><span class="en">Screens</span></a>
       <a href="#download"><span class="ar">التحميل</span><span class="en">Download</span></a>
-      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="docs.html"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
       <button class="lang-btn" type="button" data-lang-toggle>English</button>
     </nav>
@@ -34,231 +37,177 @@
 </header>
 
 <main id="main">
-
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="ar">تطبيق إسلامي مفتوح المصدر</span><span class="en">Open-source Islamic app</span></p>
-      <h1 class="display">
-        <span class="ar">صلاتك وأذكارك وقرآنك، في مكان واحد.</span>
-        <span class="en">Your prayers, adhkar and Quran, in one place.</span>
-      </h1>
-      <p class="lead">
-        <span class="ar">مواقيت دقيقة حسب موقعك، والأذكار اليومية، والمصحف كاملاً مع التفسير والترجمة، واتجاه القبلة. بلا حسابات ولا إعلانات.</span>
-        <span class="en">Accurate prayer times for your location, daily adhkar, the full Mushaf with tafsir and translation, and Qibla direction. No accounts, no ads.</span>
-      </p>
-      <div class="cta">
-        <a class="btn btn-gold" href="https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk">
-          <span class="ar">تحميل للأندرويد (APK)</span><span class="en">Download for Android (APK)</span>
-        </a>
-        <a class="btn btn-line" href="docs.html"><span class="ar">الوثائق</span><span class="en">Read the docs</span></a>
-        <a class="btn btn-line" href="#" data-web-link hidden><span class="ar">النسخة الويب</span><span class="en">Web version</span></a>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="ar">تطبيقك لليوم كله</span><span class="en">A companion for the whole day</span></p>
+        <h1 class="display">
+          <span class="ar">صلاتك وأذكارك وقرآنك، في مكان واحد.</span>
+          <span class="en">Your prayers, adhkar and Quran, in one place.</span>
+        </h1>
+        <p class="lead">
+          <span class="ar">مواقيت صلاة دقيقة، وأذكارك اليومية، والمصحف مع التفسير والترجمة، واتجاه القبلة. كل ما تحتاجه، بلا حسابات ولا إعلانات.</span>
+          <span class="en">Accurate prayer times, daily adhkar, the Quran with tafsir and translation, and Qibla direction. What you need, with no account and no ads.</span>
+        </p>
+        <div class="cta">
+          <a class="btn btn-gold" href="https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk">
+            <span class="ar">حمّل التطبيق للأندرويد</span><span class="en">Download for Android</span>
+          </a>
+          <a class="btn btn-line" href="docs.html"><span class="ar">تعرّف على التطبيق</span><span class="en">Explore the app</span></a>
+          <a class="btn btn-line" href="#" data-web-link hidden><span class="ar">افتح تطبيق الويب</span><span class="en">Open the web app</span></a>
+        </div>
+        <p class="hint">
+          <span class="ar">الإصدار 1.1.0 · أندرويد 7.0 أو أحدث</span>
+          <span class="en">Version 1.1.0 · Android 7.0 or newer</span>
+        </p>
       </div>
-      <p class="hint">
-        <span class="ar">الإصدار 1.1.0 · يتطلب أندرويد 7.0 أو أحدث</span>
-        <span class="en">Version 1.1.0 · Requires Android 7.0 or newer</span>
-      </p>
-    </div>
 
-    <div class="hero-art" aria-hidden="true">
-      <div class="arch-rings"><i></i><i></i><i></i></div>
-      <div class="arch-frame">
-        <img src="assets/screen-home.jpg" alt="" width="390" height="844" fetchpriority="high">
-      </div>
-      <div class="float float-qibla">
-        <img src="assets/screen-qibla.jpg" alt="" width="390" height="844" loading="lazy">
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch-rings"><i></i><i></i><i></i></div>
+        <div class="arch-frame"><img src="assets/screen-home.jpg" alt="" width="390" height="844" fetchpriority="high"></div>
+        <div class="float float-qibla"><img src="assets/screen-qibla.jpg" alt="" width="390" height="844" loading="lazy"></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- FEATURES: numbered almanac -->
-<section class="features" id="features">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker"><span class="ar">ما الذي يقدمه</span><span class="en">What it does</span></p>
-      <h2 class="title">
-        <span class="ar">ثمانية أشياء يومية، في تطبيق هادئ.</span>
-        <span class="en">Eight daily things, in one quiet app.</span>
-      </h2>
-    </header>
+  <!-- FIVE PRAYERS: a daily rhythm, not a feature-card list -->
+  <section class="prayer-arc" aria-labelledby="prayer-title">
+    <div class="wrap">
+      <header class="section-heading">
+        <p class="kicker"><span class="ar">إيقاع يومك</span><span class="en">A daily rhythm</span></p>
+        <h2 class="title" id="prayer-title">
+          <span class="ar">خمس صلوات، في وقتها.</span>
+          <span class="en">Five prayers, in their time.</span>
+        </h2>
+        <p class="section-intro">
+          <span class="ar">تُحسب المواقيت حسب موقعك أو المدينة التي تختارها، مع طرق حساب متعددة وإشعارات للصلاة.</span>
+          <span class="en">Prayer times calculated for your location or chosen city, with multiple calculation methods and prayer alerts.</span>
+        </p>
+      </header>
+      <ol class="prayer-line">
+        <li><span class="prayer-dot"></span><span class="prayer-name"><span class="ar">الفجر</span><span class="en">Fajr</span></span></li>
+        <li><span class="prayer-dot"></span><span class="prayer-name"><span class="ar">الظهر</span><span class="en">Dhuhr</span></span></li>
+        <li><span class="prayer-dot"></span><span class="prayer-name"><span class="ar">العصر</span><span class="en">Asr</span></span></li>
+        <li><span class="prayer-dot"></span><span class="prayer-name"><span class="ar">المغرب</span><span class="en">Maghrib</span></span></li>
+        <li><span class="prayer-dot"></span><span class="prayer-name"><span class="ar">العشاء</span><span class="en">Isha</span></span></li>
+      </ol>
+    </div>
+  </section>
 
-    <ol class="almanac">
-      <li>
-        <span class="num">١</span>
-        <div>
-          <h3><span class="ar">مواقيت الصلاة</span><span class="en">Prayer times</span></h3>
-          <p><span class="ar">مواقيت دقيقة حسب موقعك أو مدينة تختارها، مع 6 طرق حساب، والمذاهب الأربعة، والتقويم الهجري.</span><span class="en">Accurate times for your location or a city you pick, with 6 calculation methods, the four madhabs, and the Hijri calendar.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٢</span>
-        <div>
-          <h3><span class="ar">الأذان والتنبيهات</span><span class="en">Adhan and alerts</span></h3>
-          <p><span class="ar">تنبيه عند كل صلاة بالأذان المدمج (مكة المكرمة)، أو بملف صوتي ترفعه بنفسك.</span><span class="en">An alert at each prayer with the built-in Makkah adhan, or an audio file you upload yourself.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٣</span>
-        <div>
-          <h3><span class="ar">القرآن الكريم</span><span class="en">The Quran</span></h3>
-          <p><span class="ar">قراءة صفحة بصفحة (604 صفحة)، وفهرس بالسور والأجزاء والأحزاب، وبحث، وإشارات مرجعية، وتفسير، وترجمة، وإعراب.</span><span class="en">Page-by-page reading (604 pages), an index by surah, juz and hizb, search, bookmarks, tafsir, translation and i'rab.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٤</span>
-        <div>
-          <h3><span class="ar">الأذكار والأدعية</span><span class="en">Adhkar and duas</span></h3>
-          <p><span class="ar">أذكار الصباح والمساء وبعد الصلاة والنوم، مع عداد لكل ذكر، ومجموعات مخصصة ترتّبها كما تشاء.</span><span class="en">Morning, evening, after-prayer and sleep adhkar with a counter for each, plus custom groups you can order yourself.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٥</span>
-        <div>
-          <h3><span class="ar">القبلة والمساجد</span><span class="en">Qibla and mosques</span></h3>
-          <p><span class="ar">اتجاه القبلة من موقعك، وخريطة بأقرب المساجد حولك.</span><span class="en">Qibla direction from your location, and a map of mosques nearby.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٦</span>
-        <div>
-          <h3><span class="ar">الحديث والتسبيح</span><span class="en">Hadith and tasbih</span></h3>
-          <p><span class="ar">مجموعة أحاديث مختارة لتقرأها في أي وقت، وعداد تسبيح بسيط.</span><span class="en">A curated collection of hadith to read any time, and a simple tasbih counter.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٧</span>
-        <div>
-          <h3><span class="ar">مظهر يناسبك</span><span class="en">A look that fits you</span></h3>
-          <p><span class="ar">أربعة أوضاع للواجهة، و8 ألوان جاهزة، والعربية والإنجليزية، والترقيم الشرقي أو الغربي.</span><span class="en">Four app themes, 8 colour presets, Arabic or English, and Eastern or Western numerals.</span></p>
-        </div>
-      </li>
-      <li>
-        <span class="num">٨</span>
-        <div>
-          <h3><span class="ar">يعمل دون إنترنت</span><span class="en">Works without a connection</span></h3>
-          <p><span class="ar">نزّل نسخ القرآن والتفسير للاستخدام دون اتصال من داخل التطبيق.</span><span class="en">Download Quran editions and tafsir for use without a connection, from inside the app.</span></p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
+  <!-- FEATURE STORIES -->
+  <section class="features" id="features">
+    <div class="wrap">
+      <header class="section-heading feature-heading">
+        <p class="kicker"><span class="ar">أكثر من مواقيت الصلاة</span><span class="en">Beyond prayer times</span></p>
+        <h2 class="title">
+          <span class="ar">ما تحتاجه للعبادة اليومية، بهدوء.</span>
+          <span class="en">Daily worship, made a little simpler.</span>
+        </h2>
+      </header>
 
-<!-- FACTS BAND -->
-<section class="band" aria-label="Facts">
-  <div class="wrap band-row">
-    <p><b>604</b><span class="ar">صفحة مصحف</span><span class="en">Mushaf pages</span></p>
-    <p><b>114</b><span class="ar">سورة</span><span class="en">Surahs</span></p>
-    <p><b>2</b><span class="ar">لغتا الواجهة</span><span class="en">Interface languages</span></p>
-    <p><b>0</b><span class="ar">إعلانات ولا حسابات</span><span class="en">Ads, no accounts</span></p>
-  </div>
-</section>
+      <div class="feature-stories">
+        <article class="story story-quran">
+          <div class="story-image"><img src="assets/screen-reader.jpg" alt="" loading="lazy" width="390" height="844"></div>
+          <div class="story-copy">
+            <p class="story-index"><span class="ar">المصحف</span><span class="en">The Quran</span></p>
+            <h3><span class="ar">اقرأ على مهل.</span><span class="en">Read at your own pace.</span></h3>
+            <p><span class="ar">مصحف كامل صفحة بصفحة، مع التفسير والترجمة والإشارات المرجعية. نزّل ما تحتاجه للقراءة دون اتصال.</span><span class="en">A complete page-by-page Mushaf, with tafsir, translation and bookmarks. Download what you need for offline reading.</span></p>
+            <a class="text-link" href="docs.html#features"><span class="ar">عن ميزات القرآن</span><span class="en">Explore Quran features</span></a>
+          </div>
+        </article>
 
-<!-- INSIDE: horizontal strip of real screens -->
-<section class="inside" id="inside">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker"><span class="ar">من داخل التطبيق</span><span class="en">Inside the app</span></p>
-      <h2 class="title">
-        <span class="ar">لقطات حقيقية من النسخة الحالية.</span>
-        <span class="en">Real screens from the current build.</span>
-      </h2>
-    </header>
-  </div>
-  <div class="strip" tabindex="0" aria-label="Screenshots">
-    <figure>
-      <div class="shot"><img src="assets/screen-home.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">الرئيسية ومواقيت اليوم</span><span class="en">Home and today's times</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-qibla.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">القبلة</span><span class="en">Qibla</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-adhkar.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">الأذكار</span><span class="en">Adhkar</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-quran.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">فهرس القرآن</span><span class="en">Quran index</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-reader.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">قارئ المصحف</span><span class="en">Mushaf reader</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-settings.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">الإعدادات</span><span class="en">Settings</span></figcaption>
-    </figure>
-    <figure>
-      <div class="shot"><img src="assets/screen-widgets.jpg" alt="" loading="lazy" width="390" height="844"></div>
-      <figcaption><span class="ar">الأدوات</span><span class="en">Widgets</span></figcaption>
-    </figure>
-  </div>
-</section>
+        <article class="story story-adhkar">
+          <div class="story-image"><img src="assets/screen-adhkar.jpg" alt="" loading="lazy" width="390" height="844"></div>
+          <div class="story-copy">
+            <p class="story-index"><span class="ar">الأذكار</span><span class="en">Daily adhkar</span></p>
+            <h3><span class="ar">أذكارك، كما تحبها.</span><span class="en">Your adhkar, your way.</span></h3>
+            <p><span class="ar">أذكار الصباح والمساء وبعد الصلاة والنوم، مع عدّاد ومجموعات يمكنك ترتيبها بنفسك.</span><span class="en">Morning, evening, post-prayer and sleep adhkar, with a counter and groups you can arrange yourself.</span></p>
+            <a class="text-link" href="docs.html#features"><span class="ar">تعرّف على الأذكار</span><span class="en">Explore adhkar</span></a>
+          </div>
+        </article>
 
-<!-- DOWNLOAD -->
-<section class="download" id="download">
-  <div class="wrap">
-    <header class="sec-head light">
-      <p class="kicker"><span class="ar">التحميل</span><span class="en">Download</span></p>
-      <h2 class="title">
-        <span class="ar">اختر النسخة المناسبة لجهازك.</span>
-        <span class="en">Pick the build for your device.</span>
-      </h2>
-    </header>
+        <article class="story story-qibla">
+          <div class="story-image"><img src="assets/screen-qibla.jpg" alt="" loading="lazy" width="390" height="844"></div>
+          <div class="story-copy">
+            <p class="story-index"><span class="ar">الموقع والقبلة</span><span class="en">Your place, your Qibla</span></p>
+            <h3><span class="ar">اعرف اتجاه القبلة.</span><span class="en">Find the Qibla direction.</span></h3>
+            <p><span class="ar">بوصلة للقبلة وخريطة للمساجد القريبة. موقعك يُستخدم للميزات التي تحتاجه فقط.</span><span class="en">A Qibla compass and a map of nearby mosques. Your location is used only for features that need it.</span></p>
+            <a class="text-link" href="privacy.html"><span class="ar">اقرأ عن الخصوصية</span><span class="en">Read about privacy</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <div class="dl-grid">
-      <article class="dl dl-main">
-        <div class="dl-main-copy">
-          <span class="tag"><span class="ar">موصى به</span><span class="en">Recommended</span></span>
-          <h3><span class="ar">تطبيق الحزب لأندرويد</span><span class="en">Al Hizb for Android</span></h3>
-          <p class="meta"><span class="ar">الإصدار 1.1.0 · نحو 16 ميغابايت · أندرويد 7.0 أو أحدث</span><span class="en">Version 1.1.0 · about 16 MB · Android 7.0 or newer</span></p>
-          <a class="btn btn-gold big" href="https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk"><span class="ar">تحميل ملف APK</span><span class="en">Download the APK</span></a>
-        </div>
+  <!-- TRUST / FACTS -->
+  <section class="band" aria-label="About the app">
+    <div class="wrap band-row">
+      <p><b>604</b><span class="ar">صفحة في المصحف</span><span class="en">Mushaf pages</span></p>
+      <p><b>114</b><span class="ar">سورة</span><span class="en">Surahs</span></p>
+      <p><b>2</b><span class="ar">لغتا الواجهة</span><span class="en">Interface languages</span></p>
+      <p><b>0</b><span class="ar">إعلانات ولا حسابات</span><span class="en">Ads, no accounts</span></p>
+    </div>
+  </section>
+
+  <!-- APP SCREENS -->
+  <section class="inside" id="inside">
+    <div class="wrap">
+      <header class="section-heading">
+        <p class="kicker"><span class="ar">من داخل التطبيق</span><span class="en">Inside the app</span></p>
+        <h2 class="title"><span class="ar">واجهة واضحة، بالعربية والإنجليزية.</span><span class="en">A clear interface, in Arabic and English.</span></h2>
+      </header>
+    </div>
+    <div class="strip" tabindex="0" aria-label="Screenshots">
+      <figure><div class="shot"><img src="assets/screen-home.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">الرئيسية ومواقيت اليوم</span><span class="en">Home and today's times</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-qibla.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">القبلة</span><span class="en">Qibla</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-adhkar.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">الأذكار</span><span class="en">Adhkar</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-quran.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">فهرس القرآن</span><span class="en">Quran index</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-reader.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">قارئ المصحف</span><span class="en">Mushaf reader</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-settings.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">الإعدادات</span><span class="en">Settings</span></figcaption></figure>
+      <figure><div class="shot"><img src="assets/screen-widgets.jpg" alt="" loading="lazy" width="390" height="844"></div><figcaption><span class="ar">الأدوات</span><span class="en">Widgets</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="download" id="download">
+    <div class="wrap download-grid">
+      <div class="download-copy">
+        <p class="kicker"><span class="ar">جاهز للبدء؟</span><span class="en">Ready when you are</span></p>
+        <h2 class="title"><span class="ar">خذ الحزب معك.</span><span class="en">Take Al Hizb with you.</span></h2>
+        <p class="download-intro"><span class="ar">نزّل التطبيق على أندرويد. لا حساب مطلوب، ولا إعلانات.</span><span class="en">Install on Android. No account needed, and no ads.</span></p>
+        <a class="btn btn-gold big" href="https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk"><span class="ar">حمّل ملف APK</span><span class="en">Download the APK</span></a>
+        <p class="hint"><span class="ar">الإصدار 1.1.0 · أندرويد 7.0 أو أحدث · نحو 16 ميغابايت</span><span class="en">Version 1.1.0 · Android 7.0 or newer · about 16 MB</span></p>
+      </div>
+      <div class="install-guide">
+        <h3><span class="ar">التثبيت بسيط</span><span class="en">A simple install</span></h3>
         <ol class="steps">
-          <li><span class="ar">افتح الملف بعد تنزيله على هاتفك.</span><span class="en">Open the file once it has downloaded.</span></li>
-          <li><span class="ar">إن طُلب منك، اسمح بالتثبيت من هذا المصدر.</span><span class="en">If asked, allow installs from this source.</span></li>
-          <li><span class="ar">اضغط تثبيت، ثم افتح التطبيق.</span><span class="en">Tap Install, then open the app.</span></li>
+          <li><span class="ar">نزّل الملف وافتحه على هاتفك.</span><span class="en">Download the file and open it on your phone.</span></li>
+          <li><span class="ar">إذا طُلب منك، اسمح بالتثبيت من هذا المصدر.</span><span class="en">If asked, allow installs from this source.</span></li>
+          <li><span class="ar">اضغط «تثبيت»، ثم افتح التطبيق.</span><span class="en">Tap “Install,” then open the app.</span></li>
         </ol>
-      </article>
-
-      <article class="dl">
-        <span class="tag"><span class="ar">المتصفح</span><span class="en">Browser</span></span>
-        <h3><span class="ar">النسخة الويب</span><span class="en">Web version</span></h3>
-        <p><span class="ar">استخدم التطبيق من أي متصفح على الحاسوب أو الهاتف.</span><span class="en">Use the app in any browser on desktop or phone.</span></p>
-        <span class="soon" data-web-soon><span class="ar">قريباً</span><span class="en">Coming soon</span></span>
-        <a class="btn btn-line" href="#" data-web-link hidden><span class="ar">فتح النسخة الويب</span><span class="en">Open web version</span></a>
-      </article>
-
-      <article class="dl dl-muted">
-        <span class="tag"><span class="ar">iOS</span><span class="en">iOS</span></span>
-        <h3><span class="ar">آيفون وآيباد</span><span class="en">iPhone and iPad</span></h3>
-        <p><span class="ar">غير متوفر بعد.</span><span class="en">Not available yet.</span></p>
-      </article>
+        <a class="download-secondary" href="docs.html#install"><span class="ar">تعليمات التثبيت بالتفصيل</span><span class="en">Full installation instructions</span></a>
+      </div>
     </div>
-
-    <p class="fineprint">
-      <span class="ar">كل الإصدارات وملاحظاتها على <a href="https://github.com/OussamaTabDev/al-hizb-website/releases">صفحة الإصدارات</a>. الصلاحيات موضحة في <a href="privacy.html">سياسة الخصوصية</a>.</span>
-      <span class="en">All versions and their notes are on the <a href="https://github.com/OussamaTabDev/al-hizb-website/releases">releases page</a>. Permissions are explained in the <a href="privacy.html">privacy policy</a>.</span>
-    </p>
-  </div>
-</section>
-
+    <div class="wrap download-foot">
+      <span><span class="ar">تعرّف على كل الإصدارات</span><span class="en">See all releases</span> · <a href="https://github.com/OussamaTabDev/al-hizb-website/releases">GitHub Releases</a></span>
+      <span class="soon-wrap"><span class="ar">النسخة الويب وiOS غير متاحتين حالياً</span><span class="en">Web and iOS versions aren’t available yet</span></span>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap foot">
     <div class="foot-brand">
-      <img src="assets/app-logo.png" alt="" width="40" height="40">
-      <span><span class="ar">الحزب · مفتوح المصدر</span><span class="en">Al Hizb · open source</span> · © <span data-year>2026</span></span>
+      <img src="assets/app-logo.png" alt="" width="38" height="38">
+      <span><strong>الحزب</strong><span class="foot-tagline"><span class="ar">لصلاتك وذكرك وقراءتك</span><span class="en">For prayer, remembrance and reading</span></span></span>
     </div>
     <nav aria-label="Footer">
-      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="docs.html"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website">GitHub</a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
     </nav>
+    <span class="copyright">© <span data-year>2026</span></span>
   </div>
 </footer>
 

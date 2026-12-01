@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>الوثائق - Al Hizb Docs</title>
-  <meta name="description" content="How to install Al Hizb, what it does, and how to build and release it. طريقة التثبيت وشرح المميزات والبناء والنشر.">
-  <meta name="theme-color" content="#314445">
+  <title>دليل الاستخدام — الحزب</title>
+  <meta name="description" content="Learn how to install Al Hizb and explore prayer times, the Quran, adhkar and Qibla.">
+  <meta name="theme-color" content="#172825">
+  <meta property="og:title" content="دليل الاستخدام — الحزب">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="icon" type="image/png" href="assets/app-logo.png">
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -13,41 +17,42 @@
 <a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">
-      <img src="assets/app-logo.png" alt="" width="36" height="36">
-      <span>الحزب <small>Al Hizb</small></span>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Al Hizb home">
+      <img src="assets/app-logo.png" alt="" width="34" height="34">
+      <span class="brand-name">الحزب</span>
     </a>
-    <nav class="nav" aria-label="Main">
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="main-nav" data-nav aria-label="Main">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
-      <a href="docs.html" aria-current="page"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="docs.html" aria-current="page"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
       <button class="lang-btn" type="button" data-lang-toggle>English</button>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="wrap">
+<div class="page-wrap">
 
   <header class="page-head">
-    <h1><span class="ar">الوثائق</span><span class="en">Documentation</span></h1>
-    <p class="section-intro" style="margin:0">
-      <span class="ar">دليل التثبيت واستخدام التطبيق، ثم ملاحظات المطورين للبناء والنشر.</span>
-      <span class="en">Install and use the app, then notes for developers on building and releasing it.</span>
-    </p>
+    <div class="wrap page-head-inner">
+      <p class="kicker"><span class="ar">الحزب · دليل التطبيق</span><span class="en">Al Hizb · app guide</span></p>
+      <h1><span class="ar">دليل الاستخدام</span><span class="en">App guide</span></h1>
+      <p class="section-intro">
+        <span class="ar">طريقة التثبيت، وما الذي يقدمه التطبيق، وكيف تُحسب المواقيت وتُحفظ بياناتك.</span>
+        <span class="en">How to install the app, what it can do, how prayer times are calculated, and how your data is handled.</span>
+      </p>
+    </div>
   </header>
 
   <nav class="toc" aria-label="On this page">
     <ol>
       <li><a href="#install"><span class="ar">التثبيت على أندرويد</span><span class="en">Install on Android</span></a></li>
-      <li><a href="#web"><span class="ar">النسخة الويب</span><span class="en">Web version</span></a></li>
       <li><a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a></li>
       <li><a href="#data"><span class="ar">مصادر البيانات والخصوصية</span><span class="en">Data sources and privacy</span></a></li>
-      <li><a href="#website-setup">Website setup</a></li>
-      <li><a href="#website-structure">Project structure</a></li>
-      <li><a href="#website-deploy">Publishing the website</a></li>
+      <li><a href="#setup"><span class="ar">إعدادات الموقع</span><span class="en">Website setup</span></a></li>
     </ol>
   </nav>
 
@@ -65,14 +70,6 @@
       <span class="ar">كل إصدار يُنشر كإصدار منفصل على GitHub. قارن رقم الإصدار قبل التحديث.</span>
       <span class="en">Each version is published as a separate GitHub release. Check the version number before updating.</span>
     </div>
-  </article>
-
-  <article class="doc" id="web">
-    <h2><span class="ar">النسخة الويب</span><span class="en">Web version</span></h2>
-    <p>
-      <span class="ar">النسخة الويب تعمل من المتصفح ولا تحتاج إلى تثبيت. رابطها سيظهر في الصفحة الرئيسية بعد نشره.</span>
-      <span class="en">The web version runs in a browser and needs no installation. Its link will appear on the home page once it is published.</span>
-    </p>
   </article>
 
   <article class="doc" id="features">
@@ -107,11 +104,6 @@
       <span class="ar">حديث يومي من مجموعة مختارة، وعداد تسبيح بسيط.</span>
       <span class="en">A daily hadith from a curated collection, and a simple tasbeeh counter.</span>
     </p>
-    <h3><span class="ar">المظهر والإعدادات</span><span class="en">Appearance and settings</span></h3>
-    <p>
-      <span class="ar">أربعة أوضاع للواجهة (فاتح، داكن، ورقي، داكن ورقي)، و8 ألوان جاهزة، والعربية والإنجليزية، والترقيم الشرقي أو الغربي.</span>
-      <span class="en">Four app themes (light, dark, paper, dark paper), 8 colour presets, Arabic or English, and Eastern or Western numerals.</span>
-    </p>
   </article>
 
   <article class="doc" id="data">
@@ -123,7 +115,7 @@
   </article>
 
   <div class="dev doc">
-    <article id="website-setup">
+    <article id="setup">
       <h2>Website setup</h2>
       <p>This is a static website. It has no package manager, build step, backend, or installation requirements. Install Python 3, then run this command from the repository directory:</p>
       <pre><code>python3 -m http.server 8000</code></pre>
@@ -134,7 +126,7 @@
       <h2>Project structure</h2>
       <ul>
         <li><code>index.html</code> – landing page and app download links.</li>
-        <li><code>docs.html</code> – installation and feature documentation.</li>
+        <li><code>docs.html</code> – app and website documentation.</li>
         <li><code>privacy.html</code> – privacy policy.</li>
         <li><code>assets/</code> – site styles and script, font, logo, and screenshots.</li>
         <li><code>.github/workflows/pages.yml</code> – automatic GitHub Pages deployment.</li>
@@ -157,13 +149,17 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <span><span class="ar">الحزب · مفتوح المصدر</span><span class="en">Al Hizb · open source</span> · © <span data-year>2026</span></span>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/app-logo.png" alt="" width="38" height="38">
+      <span><strong>الحزب</strong><span class="foot-tagline"><span class="ar">لصلاتك وذكرك وقراءتك</span><span class="en">For prayer, remembrance and reading</span></span></span>
+    </div>
     <nav aria-label="Footer">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
       <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
     </nav>
+    <span class="copyright">© <span data-year>2026</span></span>
   </div>
 </footer>
 

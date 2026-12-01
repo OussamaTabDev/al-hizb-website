@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>سياسة الخصوصية - Al Hizb Privacy</title>
-  <meta name="description" content="What Al Hizb stores, what it sends over the network, and which Android permissions it uses. ما الذي يحفظه التطبيق وما الذي يرسله عبر الشبكة.">
-  <meta name="theme-color" content="#314445">
+  <title>سياسة الخصوصية — الحزب</title>
+  <meta name="description" content="What Al Hizb stores, what it sends over the network, and which Android permissions it uses. سياسة خصوصية تطبيق الحزب.">
+  <meta name="theme-color" content="#172825">
+  <meta property="og:title" content="سياسة الخصوصية — الحزب">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="icon" type="image/png" href="assets/app-logo.png">
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -13,30 +17,34 @@
 <a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">
-      <img src="assets/app-logo.png" alt="" width="36" height="36">
-      <span>الحزب <small>Al Hizb</small></span>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Al Hizb home">
+      <img src="assets/app-logo.png" alt="" width="34" height="34">
+      <span class="brand-name">الحزب</span>
     </a>
-    <nav class="nav" aria-label="Main">
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="main-nav" data-nav aria-label="Main">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
-      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="docs.html"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
       <a href="privacy.html" aria-current="page"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
       <button class="lang-btn" type="button" data-lang-toggle>English</button>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="wrap">
+<div class="page-wrap">
 
   <header class="page-head">
-    <h1><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></h1>
-    <p class="section-intro" style="margin:0">
-      <span class="ar">آخر تحديث: 30 نوفمبر 2026. هذه الصفحة تصف ما يفعله التطبيق فعلاً وفق الكود المصدري.</span>
-      <span class="en">Last updated: 30 November 2026. This page describes what the app actually does, based on its source code.</span>
-    </p>
+    <div class="wrap page-head-inner">
+      <p class="kicker"><span class="ar">بياناتك تبقى لك</span><span class="en">Your data stays yours</span></p>
+      <h1><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></h1>
+      <p class="section-intro">
+        <span class="ar">آخر تحديث: 30 نوفمبر 2026. تصف هذه الصفحة ما يفعله التطبيق وفق الكود المصدري.</span>
+        <span class="en">Last updated: 30 November 2026. This page describes what the app does, based on its source code.</span>
+      </p>
+    </div>
   </header>
 
   <article class="doc">
@@ -122,13 +130,17 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <span><span class="ar">الحزب · مفتوح المصدر</span><span class="en">Al Hizb · open source</span> · © <span data-year>2026</span></span>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/app-logo.png" alt="" width="38" height="38">
+      <span><strong>الحزب</strong><span class="foot-tagline"><span class="ar">لصلاتك وذكرك وقراءتك</span><span class="en">For prayer, remembrance and reading</span></span></span>
+    </div>
     <nav aria-label="Footer">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
-      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
-      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+      <a href="docs.html"><span class="ar">دليل الاستخدام</span><span class="en">Guide</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">مصدر الموقع</span><span class="en">Website source</span></a>
     </nav>
+    <span class="copyright">© <span data-year>2026</span></span>
   </div>
 </footer>
 
