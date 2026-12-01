@@ -1,0 +1,44 @@
+# Al Hizb website
+
+Arabic/English static website for Al Hizb. It includes the landing page, feature overview, screenshots, installation documentation, and privacy policy.
+
+**Live site:** https://oussamatabdev.github.io/al-hizb-website/  
+**Android download:** [Latest APK](https://github.com/OussamaTabDev/al-hizb-website/releases/latest/download/app-release.apk)
+
+## Run locally
+
+No Node.js, package installation, build step, or backend is required. From this directory, run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>. Stop the server with `Ctrl+C`.
+
+## Publish / deploy
+
+The `Deploy GitHub Pages` workflow publishes the repository root whenever a commit is pushed to `main`, and can also be run manually from the Actions tab.
+
+To enable it on a newly created repository:
+
+1. Open **Settings → Pages**.
+2. Set **Build and deployment → Source** to **GitHub Actions**.
+3. Push to `main` or run the workflow manually.
+
+The site uses relative asset and page links, so it works both at the GitHub Pages project URL and on a custom static host. No build output needs to be generated.
+
+## Android download releases
+
+The website's download buttons use the `app-release.apk` asset from the latest GitHub Release in this repository. To publish an update, create a release with a `v*` tag (for example `v1.2.0`) and attach the signed APK using the exact asset name `app-release.apk`. The current public download is Al Hizb v1.1.0.
+
+## Contents
+
+- `index.html` — landing page
+- `docs.html` — app and website documentation
+- `privacy.html` — privacy policy
+- `assets/` — styles, scripts, font, logo, and screenshots
+- `.github/workflows/pages.yml` — GitHub Pages deployment
+
+## Website source
+
+This repository contains the website only. The Android application is distributed as an APK release; this repository does not contain its Android source or signing keys.

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية - Al Hizb Privacy</title>
+  <meta name="description" content="What Al Hizb stores, what it sends over the network, and which Android permissions it uses. ما الذي يحفظه التطبيق وما الذي يرسله عبر الشبكة.">
+  <meta name="theme-color" content="#314445">
+  <link rel="icon" type="image/png" href="assets/app-logo.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/app-logo.png" alt="" width="36" height="36">
+      <span>الحزب <small>Al Hizb</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="privacy.html" aria-current="page"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+      <button class="lang-btn" type="button" data-lang-toggle>English</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+  <header class="page-head">
+    <h1><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></h1>
+    <p class="section-intro" style="margin:0">
+      <span class="ar">آخر تحديث: 30 نوفمبر 2026. هذه الصفحة تصف ما يفعله التطبيق فعلاً وفق الكود المصدري.</span>
+      <span class="en">Last updated: 30 November 2026. This page describes what the app actually does, based on its source code.</span>
+    </p>
+  </header>
+
+  <article class="doc">
+    <h2><span class="ar">ملخص</span><span class="en">Summary</span></h2>
+    <ul>
+      <li><span class="ar">لا يوجد حساب ولا تسجيل دخول.</span><span class="en">No account or sign-in.</span></li>
+      <li><span class="ar">لا توجد إعلانات ولا أدوات تتبع أو تحليلات في الكود.</span><span class="en">No ads, tracking or analytics SDKs in the code.</span></li>
+      <li><span class="ar">الإعدادات والبيانات الشخصية تُحفظ على جهازك فقط.</span><span class="en">Settings and personal data are stored only on your device.</span></li>
+      <li><span class="ar">موقعك يُستخدم لحساب المواقيت والقبلة، وقد يُرسل إلى خدمتين عامتين كما هو موضح أدناه.</span><span class="en">Your location is used for prayer times and Qibla, and may be sent to two public services as described below.</span></li>
+    </ul>
+  </article>
+
+  <article class="doc">
+    <h2><span class="ar">البيانات المحفوظة على جهازك</span><span class="en">Data stored on your device</span></h2>
+    <p>
+      <span class="ar">الإعدادات (المدينة، الموقع المحفوظ، طريقة الحساب، المظهر، اللغة، الإشعارات، وملف الأذان المرفوع إن وُجد) ضمن المفتاح <code>azan-settings</code>، والمدن المحفوظة، والإشارات المرجعية للقرآن، والأذكار والأدعية المخصصة وترتيبها، وحالة الترحيب الأولي. أما نسخ القرآن التي تنزّلها للاستخدام دون اتصال فتُحفظ في قاعدة بيانات المتصفح (IndexedDB).</span>
+      <span class="en">Settings (city, saved location, calculation method, theme, language, notifications, and any uploaded adhan audio) under <code>azan-settings</code>; saved cities; Quran bookmarks; custom adhkar and duas and their ordering; and the first-run state, all in local storage. Quran editions you download for offline use are kept in the browser's IndexedDB.</span>
+    </p>
+    <p>
+      <span class="ar">الملاحظات (Feedback) تُحفظ محلياً فقط تحت المفتاح <code>app-feedback</code> ولا تُرسل إلى أي خادم.</span>
+      <span class="en">Feedback is saved locally only, under <code>app-feedback</code>, and is not sent to any server.</span>
+    </p>
+  </article>
+
+  <article class="doc">
+    <h2><span class="ar">الموقع</span><span class="en">Location</span></h2>
+    <p>
+      <span class="ar">يُستخدم الموقع لحساب مواقيت الصلاة واتجاه القبلة. عند طلب موقعك الحالي تُرسل إحداثياتك (خط العرض وخط الطول) إلى:</span>
+      <span class="en">Your location is used for prayer times and the Qibla direction. When you use your current location, your coordinates (latitude and longitude) are sent to:</span>
+    </p>
+    <ul>
+      <li><span class="ar"><strong>Nominatim</strong> (nominatim.openstreetmap.org) للحصول على اسم المكان من الإحداثيات.</span><span class="en"><strong>Nominatim</strong> (nominatim.openstreetmap.org) to turn the coordinates into a place name.</span></li>
+      <li><span class="ar"><strong>Overpass API</strong> (overpass-api.de) للبحث عن أماكن العبادة (المساجد) في نطاق 5 كم من موقعك.</span><span class="en"><strong>Overpass API</strong> (overpass-api.de) to find mosques within 5 km of your location.</span></li>
+    </ul>
+    <p>
+      <span class="ar">الموقع المحفوظ يبقى على جهازك. يمكنك في أي وقت تغيير المدينة أو حذف الإعدادات. روابط خرائط Google تُفتح فقط عند النقر عليها.</span>
+      <span class="en">The saved location stays on your device, and you can change the city or clear settings at any time. Google Maps links open only when you tap them.</span>
+    </p>
+  </article>
+
+  <article class="doc">
+    <h2><span class="ar">الاتصال بالشبكة</span><span class="en">Network requests</span></h2>
+    <p><span class="ar">يتصل التطبيق بالخدمات التالية عند الحاجة:</span><span class="en">The app connects to these services when needed:</span></p>
+    <ul>
+      <li><span class="ar">بيانات القرآن والترجمة والتفسير: api.alquran.cloud، text.quran.ws، cdn.islamic.network، وcdn.jsdelivr.net (مستودع tafsir_api).</span><span class="en">Quran, translation and tafsir data: api.alquran.cloud, text.quran.ws, cdn.islamic.network and cdn.jsdelivr.net (the tafsir_api repository).</span></li>
+      <li><span class="ar">المواقيت والمساجد والموقع: nominatim.openstreetmap.org وoverpass-api.de.</span><span class="en">Location, mosques and places: nominatim.openstreetmap.org and overpass-api.de.</span></li>
+      <li><span class="ar">مكتبة الخريطة Leaflet من unpkg.com.</span><span class="en">The Leaflet map library from unpkg.com.</span></li>
+      <li><span class="ar">استيراد الأذكار: إذا أدخلت رابط ملف في صفحة الأذكار، يتم جلبه من ذلك الرابط.</span><span class="en">Adhkar import: if you enter a file URL on the Adhkar page, the app fetches that URL.</span></li>
+    </ul>
+    <p>
+      <span class="ar">هذه الخدمات ترى عنوان IP الخاص بجهازك وطلباتك، وسياساتها تحكم ما تحفظه. التطبيق لا يرسل إليها اسمك أو بيانات حسابك لأنه لا يملك حساباً.</span>
+      <span class="en">These services see your device's IP address and the request itself, and their own policies govern what they keep. The app does not send your name or account data, because it has no accounts.</span>
+    </p>
+  </article>
+
+  <article class="doc">
+    <h2><span class="ar">أذونات أندرويد</span><span class="en">Android permissions</span></h2>
+    <p><span class="ar">هذه الأذونات مُعلنة في ملف <code>AndroidManifest.xml</code>:</span><span class="en">These permissions are declared in <code>AndroidManifest.xml</code>:</span></p>
+    <ul>
+      <li><code>INTERNET</code> – <span class="ar">الاتصال بالخدمات أعلاه.</span><span class="en">connect to the services above.</span></li>
+      <li><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> – <span class="ar">الموقع للمواقيت والقبلة.</span><span class="en">location for prayer times and Qibla.</span></li>
+      <li><code>POST_NOTIFICATIONS</code> – <span class="ar">عرض تنبيهات الصلاة.</span><span class="en">show prayer notifications.</span></li>
+      <li><code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code> – <span class="ar">جدولة التنبيه في وقت الصلاة.</span><span class="en">schedule alerts at prayer time.</span></li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code> – <span class="ar">إعادة جدولة التنبيهات بعد إعادة تشغيل الجهاز.</span><span class="en">reschedule alerts after a device restart.</span></li>
+      <li><code>FOREGROUND_SERVICE</code>, <code>WAKE_LOCK</code> – <span class="ar">تشغيل الأذان والتنبيهات بموثوقية.</span><span class="en">play adhan and alerts reliably.</span></li>
+      <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> – <span class="ar">طلب استثناء من توفير البطارية لضمان وصول التنبيهات. يمكنك رفضه.</span><span class="en">ask to be excluded from battery optimisation so alerts arrive. You can decline.</span></li>
+    </ul>
+  </article>
+
+  <article class="doc">
+    <h2><span class="ar">الأطفال والتواصل</span><span class="en">Children and contact</span></h2>
+    <p>
+      <span class="ar">التطبيق لا يجمع بيانات شخصية لأي فئة عمرية. لأي استفسار عن هذه السياسة، افتح مشكلة (Issue) في مستودع المشروع على GitHub.</span>
+      <span class="en">The app does not collect personal data from any age group. For questions about this policy, open an issue in the project repository on GitHub.</span>
+    </p>
+    <p>
+      <span class="ar">إذا تغيّر أي شيء في هذه السياسة، سيتم تحديث هذه الصفحة وتاريخ آخر تحديث أعلاها.</span>
+      <span class="en">If anything in this policy changes, this page will be updated along with the date at the top.</span>
+    </p>
+  </article>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span><span class="ar">الحزب · مفتوح المصدر</span><span class="en">Al Hizb · open source</span> · © <span data-year>2026</span></span>
+    <nav aria-label="Footer">
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="docs.html"><span class="ar">الوثائق</span><span class="en">Docs</span></a>
+      <a href="https://github.com/OussamaTabDev/al-hizb-website"><span class="ar">الكود</span><span class="en">Source</span></a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
